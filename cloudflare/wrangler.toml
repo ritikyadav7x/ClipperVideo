@@ -2,7 +2,7 @@ name = "clippervideo-dashboard"
 main = "worker.js"
 account_id = "f21974d92f6ae20349512da02b9d887a"
 compatibility_date = "2026-01-01"
-workers_dev = false
+workers_dev = true
 preview_urls = false
 
 [vars]
