@@ -1,6 +1,31 @@
 name = "clippervideo-dashboard"
 main = "worker.js"
+account_id = "f21974d92f6ae20349512da02b9d887a"
 compatibility_date = "2026-01-01"
+workers_dev = false
+preview_urls = false
+
+[vars]
+ACCESS_ISSUER = "https://damp-recipe-ef37.cloudflareaccess.com"
+ACCESS_AUD = "63aa7bf3deaaa76214ce00385a2ab3aef1a0012b2fe87ce521dc85dc9d7f8b6a"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "clippervideo"
+database_id = "a345eb73-62ce-4626-a117-4e93b5377da8"
+
+[[r2_buckets]]
+binding = "SOURCE"
+bucket_name = "clippervideo-source"
+
+[[r2_buckets]]
+binding = "CLIPS"
+bucket_name = "clippervideo-clips"
+
+[[queues.producers]]
+binding = "JOBS"
+queue = "clippervideo-jobs"
+
 [assets]
 directory = "./public"
 binding = "ASSETS"
